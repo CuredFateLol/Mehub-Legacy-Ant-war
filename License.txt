@@ -1,0 +1,8 @@
+MeHub Legacy - Ant War Script License
+Original Creator: EdzefdX (Edzefd / EdzefdXA)
+Updated & Maintained by: CuredFateLol
+Terms of Use:
+1. You are free to use, copy, edit, and modify any part of this script.
+2. If you modify, update, or redistribute this script, you must keep and
+credit the original creator (EdzefdX) in the Credits section.
+This script is shared openly for the community and provided as-is.
